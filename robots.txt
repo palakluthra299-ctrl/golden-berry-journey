@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /api/
 
-Sitemap: https://www.wellwith.shop/sitemap.xml
+Sitemap: https://wellwithshop.vercel.app/sitemap.xml
