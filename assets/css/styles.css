@@ -4121,8 +4121,7 @@ body.cc-open { overflow: hidden; }
   font-size: clamp(46px, 7.8vw, 91px);
   letter-spacing: -.055em;
   text-shadow: 0 0 7px #fff, 0 0 19px #ff284b, 5px 5px 0 #5d0010;
-  opacity: 0;
-  animation: offerBounce .42s calc(var(--i) * 90ms) cubic-bezier(.2,1.45,.35,1) forwards;
+  animation: offerBounce .42s calc(var(--i) * 90ms) cubic-bezier(.2,1.45,.35,1) both;
 }
 .offer-pendulum {
   position: absolute; z-index: 3; top: -32px; left: 17%; width: 5px; height: 128px; background: #070002; transform-origin: 50% 0; animation: offerPendulum .72s ease-in-out infinite alternate;
@@ -4143,7 +4142,7 @@ body.cc-open { overflow: hidden; }
   display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .08em .18em; max-width: 920px;
 }
 .offer-sale strong {
-  color: #fff; font-size: clamp(36px,7vw,82px); line-height: .9; letter-spacing: -.04em; text-shadow: 0 0 8px #fff, 0 0 26px #ff153c, 0 0 52px rgba(255,0,42,.72); opacity: 0; animation: offerWord .32s calc(var(--i) * 170ms) cubic-bezier(.15,1.4,.3,1) forwards;
+  color: #fff; font-size: clamp(36px,7vw,82px); line-height: .9; letter-spacing: -.04em; text-shadow: 0 0 8px #fff, 0 0 26px #ff153c, 0 0 52px rgba(255,0,42,.72); animation: offerWord .32s calc(var(--i) * 170ms) cubic-bezier(.15,1.4,.3,1) both;
 }
 .offer-sale strong:last-child {
   color: #ff3152; -webkit-text-stroke: 1px #fff;

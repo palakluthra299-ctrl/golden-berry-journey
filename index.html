@@ -46,7 +46,7 @@
     "url": "https://wellwithshop.vercel.app/"
   }
   </script>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261111-1">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261218-1">
   <link rel="stylesheet" href="assets/css/navratri-banner.css?v=20261012-4">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-M35JWF75RT"></script>
@@ -388,7 +388,14 @@
             });
           }
         }
-        renderScene(OFFER_KINETIC_CONFIG[0]);
+        /* Reduced motion: no rotation — show the actual offer scene statically. */
+        var startScene = OFFER_KINETIC_CONFIG[0];
+        if (reduceMotion) {
+          for (var s = 0; s < OFFER_KINETIC_CONFIG.length; s++) {
+            if (OFFER_KINETIC_CONFIG[s].scene === "sale") { startScene = OFFER_KINETIC_CONFIG[s]; break; }
+          }
+        }
+        renderScene(startScene);
         if (!reduceMotion) window.setInterval(function () {
           index = (index + 1) % OFFER_KINETIC_CONFIG.length;
           renderScene(OFFER_KINETIC_CONFIG[index]);
